@@ -957,6 +957,7 @@
     'PUYANEBANANE': 'PuyaneBanane.png',
     'SAM': 'Sam.png',
     'EMMA': 'Emma.png',
+    'HUSA': 'Husa.jpg',
     '25 CENT': '25 Cent.png'
   };
 
