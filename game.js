@@ -949,7 +949,7 @@
     'PAT': 'Pat.png',
     'GEORGE': 'George.png',
     'VOLV0X': 'volvox.png',
-    'MYSTERY DILF': 'Mystery Dilf.png',
+    'MYSTERY DILF': 'Mystery Dilf.webp',
     'BEN': 'Ben.png',
     'BIGJO': 'BigJo.png',
     'T-LOW': 'T-Low.png',
@@ -958,11 +958,14 @@
     'SAM': 'Sam.png',
     'EMMA': 'Emma.png',
     'HUSA': 'Husa.jpg',
+    'CLAIRE BEAR': 'Claire Bear.png',
+    'JULESRULES': 'Julesrules.png',
     '25 CENT': '25 Cent.png'
   };
 
   const leaderboardDisplayNames = {
-    'PLAYER 6222': 'Mystery Dilf'
+    'PLAYER 6222': 'Mystery Dilf',
+    'PLAYER F416': 'Mystery Dilf'
   };
 
   function normalizeLeaderboardName(playerName = '') {
