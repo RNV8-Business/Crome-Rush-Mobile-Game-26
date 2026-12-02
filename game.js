@@ -960,12 +960,17 @@
     'HUSA': 'Husa.jpg',
     'CLAIRE BEAR': 'Claire Bear.png',
     'JULESRULES': 'Julesrules.png',
+    'ELI': 'Eli.jpg',
+    'RICI3': 'Rici3.jpg',
+    'MARIA': 'Maria.jpg',
+    'JIAYI': 'Jiayi.jpg',
+    'BIG SIMON': 'Big Simon.jpg',
     '25 CENT': '25 Cent.png'
   };
 
   const leaderboardDisplayNames = {
     'PLAYER 6222': 'Mystery Dilf',
-    'PLAYER F416': 'Mystery Dilf'
+    'PLAYER F416': 'Big Simon'
   };
 
   function normalizeLeaderboardName(playerName = '') {
